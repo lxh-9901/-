@@ -1,0 +1,10 @@
+streamlit>=1.30
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+tensorflow>=2.12
+xgboost
+lightgbm
+PyWavelets
